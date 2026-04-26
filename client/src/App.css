@@ -1,0 +1,367 @@
+.app {
+  min-height: 100vh;
+  padding: clamp(1.25rem, 4vw, 2.5rem) 1rem 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.app-card {
+  width: 100%;
+  max-width: 34rem;
+  background: #fff;
+  border-radius: 1.25rem;
+  box-shadow:
+    0 1px 2px rgba(20, 32, 51, 0.06),
+    0 12px 40px rgba(30, 58, 95, 0.12);
+  border: 1px solid rgba(30, 58, 95, 0.08);
+  overflow: hidden;
+}
+
+.app-header {
+  padding: clamp(1.25rem, 3vw, 1.75rem) clamp(1.25rem, 3vw, 1.75rem) 1rem;
+  background: linear-gradient(135deg, #1e3a5f 0%, #2d5a87 100%);
+  color: #f4f7fc;
+}
+
+.title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.35rem, 3.5vw, 1.6rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  opacity: 0.92;
+  max-width: 28ch;
+  line-height: 1.45;
+}
+
+.subtitle kbd {
+  display: inline-block;
+  padding: 0.1em 0.45em;
+  margin: 0 0.1em;
+  font-size: 0.8em;
+  font-family: inherit;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 0.35rem;
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.12);
+}
+
+.error-banner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.85rem 1.25rem;
+  background: #fff5f5;
+  border-bottom: 1px solid #f5c6c6;
+  color: #8b1a1a;
+  font-size: 0.9rem;
+}
+
+.error-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.btn-dismiss {
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6b1212;
+  background: #fff;
+  border: 1px solid #e8b4b4;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+.btn-dismiss:hover {
+  background: #fff0f0;
+}
+
+.btn-dismiss:focus-visible {
+  outline: 2px solid #c53030;
+  outline-offset: 2px;
+}
+
+.composer {
+  padding: 1.25rem clamp(1.25rem, 3vw, 1.75rem) 1rem;
+  border-bottom: 1px solid #e8edf4;
+}
+
+.label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #2c3d55;
+}
+
+.input-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.text-input {
+  flex: 1 1 12rem;
+  min-width: 0;
+  padding: 0.65rem 0.85rem;
+  font-size: 1rem;
+  border: 1px solid #c5d0e0;
+  border-radius: 0.65rem;
+  background: #fafbfd;
+  transition:
+    border-color 0.15s,
+    box-shadow 0.15s,
+    background 0.15s;
+}
+
+.text-input:hover:not(:disabled) {
+  border-color: #a8b8d0;
+  background: #fff;
+}
+
+.text-input:focus {
+  outline: none;
+  border-color: #2d5a87;
+  box-shadow: 0 0 0 3px rgba(45, 90, 135, 0.2);
+  background: #fff;
+}
+
+.text-input:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.text-input::placeholder {
+  color: #8a9bb0;
+}
+
+.hint {
+  margin: 0.55rem 0 0;
+  font-size: 0.8rem;
+  color: #5c6d82;
+}
+
+.hint-warn {
+  color: #b45309;
+  font-weight: 600;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 0.65rem;
+  border: none;
+  cursor: pointer;
+  transition:
+    background 0.15s,
+    transform 0.1s,
+    box-shadow 0.15s;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn-primary {
+  padding: 0.65rem 1.1rem;
+  color: #fff;
+  background: linear-gradient(180deg, #3d7ab8 0%, #2d5a87 100%);
+  box-shadow: 0 1px 2px rgba(30, 58, 95, 0.2);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: linear-gradient(180deg, #4588c9 0%, #356598 100%);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.btn-primary:focus-visible {
+  outline: 2px solid #1e3a5f;
+  outline-offset: 2px;
+}
+
+.list-section {
+  padding: 1rem clamp(1.25rem, 3vw, 1.75rem) 1.5rem;
+}
+
+.list-toolbar {
+  margin-bottom: 0.75rem;
+}
+
+.list-heading {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #2c3d55;
+  letter-spacing: 0.01em;
+}
+
+.list-meta {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.78rem;
+  color: #6b7c92;
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  background: #f6f8fc;
+  border: 1px solid #e2e9f2;
+  border-radius: 0.75rem;
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    box-shadow 0.15s;
+}
+
+.todo-item:hover {
+  background: #eef3fa;
+  border-color: #d0dbe8;
+  box-shadow: 0 2px 8px rgba(30, 58, 95, 0.06);
+}
+
+.todo-text {
+  text-align: left;
+  flex: 1;
+  min-width: 0;
+  word-break: break-word;
+  font-size: 0.95rem;
+  color: #1a2535;
+  line-height: 1.45;
+}
+
+.btn-remove {
+  flex-shrink: 0;
+  padding: 0.45rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #8b2942;
+  background: #fff;
+  border: 1px solid #e8c4cf;
+}
+
+.btn-remove:hover:not(:disabled) {
+  background: #fff5f7;
+  border-color: #dcb0bd;
+}
+
+.btn-remove:focus-visible {
+  outline: 2px solid #b83250;
+  outline-offset: 2px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 2rem 1rem 1.5rem;
+  color: #5c6d82;
+}
+
+.empty-icon {
+  width: 3rem;
+  height: 3rem;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #e8eef7, #dce6f4);
+  border: 2px dashed #b8c8dc;
+  opacity: 0.9;
+}
+
+.empty-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #2c3d55;
+}
+
+.empty-text {
+  margin: 0 auto;
+  max-width: 26ch;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.skeleton .todo-item {
+  pointer-events: none;
+}
+
+.skeleton-row {
+  background: #f0f3f9 !important;
+  border-color: #e2e9f2 !important;
+}
+
+.skeleton-line,
+.skeleton-btn {
+  display: block;
+  border-radius: 0.35rem;
+  background: linear-gradient(
+    90deg,
+    #e4eaf3 0%,
+    #f4f7fb 45%,
+    #e4eaf3 90%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.1s ease-in-out infinite;
+}
+
+.skeleton-line {
+  flex: 1;
+  height: 0.85rem;
+  max-width: 70%;
+}
+
+.skeleton-btn {
+  width: 4.25rem;
+  height: 2rem;
+  flex-shrink: 0;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 100% 0;
+  }
+  100% {
+    background-position: -100% 0;
+  }
+}
+
+@media (max-width: 380px) {
+  .input-row {
+    flex-direction: column;
+  }
+
+  .btn-primary {
+    width: 100%;
+  }
+
+  .list-meta {
+    display: none;
+  }
+}

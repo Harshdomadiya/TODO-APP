@@ -1,0 +1,17 @@
+{
+  "name": "todo-app",
+  "private": true,
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run start -w server\" \"npm run start -w client\"",
+    "build": "npm run build -w client",
+    "start": "cross-env NODE_ENV=production npm run start -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "cross-env": "^7.0.3"
+  }
+}
